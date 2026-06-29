@@ -1,0 +1,29 @@
+id,type,area,address,severity,status,reported_date,description,latitude,longitude
+ISS-001,Water,Andheri West,"Lokhandwala Complex, near D-Mart, Andheri W",High,Open,2025-06-10,Main pipeline burst no supply for 3 days,19.1367,72.8296
+ISS-002,Sewage,Dharavi,"90 Feet Road, Sector 5, Dharavi",High,In Progress,2025-06-08,Overflow blocking road stench unbearable,19.0422,72.8553
+ISS-003,Signal,Bandra West,"SV Road & Hill Road junction, Bandra W",Medium,Open,2025-06-12,Traffic signal non-functional since 5 days,19.0596,72.8295
+ISS-004,Garbage,Kurla East,"LBS Marg near Kurla Station Gate 2",High,Open,2025-06-09,Overflowing dumpster not collected in a week,19.0726,72.8796
+ISS-005,Parking,Colaba,"Colaba Causeway near Regal Cinema",Low,Resolved,2025-06-01,Illegal vehicles blocking fire lane,18.9220,72.8347
+ISS-006,Road,Powai,"Hiranandani Gardens, near Rodas Hotel",Medium,Open,2025-06-11,Potholes causing accidents after monsoon,19.1197,72.9060
+ISS-007,Water,Ghatkopar East,"RK Singh Marg, Ghatkopar E Metro Exit 2",Medium,In Progress,2025-06-07,Low water pressure in buildings 3 to 7,19.0862,72.9081
+ISS-008,Garbage,Malad West,"Malviya Road, near Infinity Mall, Malad W",High,Open,2025-06-13,Construction debris dumped on footpath,19.1857,72.8484
+ISS-009,Signal,Dadar West,"Gokhale Road & Senapati Bapat Marg, Dadar",High,Open,2025-06-14,Signal timing wrong causing 2km backup,19.0187,72.8426
+ISS-010,Sewage,Govandi,"Deonar Farm Road, near bus depot, Govandi",High,Open,2025-06-06,Underground drain collapsed pit forming,19.0568,72.9187
+ISS-011,Parking,Juhu,"JVPD Scheme, Gulmohar Road, Juhu",Medium,Open,2025-06-05,Encroachment by shops on public parking,19.1075,72.8263
+ISS-012,Water,Borivali East,"IC Colony, Eksar Road, Borivali E",Low,Resolved,2025-05-28,Leaking pipe wasting water on street,19.2307,72.8567
+ISS-013,Road,Sion,"Sion-Panvel Expressway service road, Sion",High,In Progress,2025-06-10,Large crater-sized pothole no signage,19.0390,72.8619
+ISS-014,Garbage,Chembur,"RCF Colony Road, Chembur",Medium,Open,2025-06-12,No garbage pickup for 4 days,19.0626,72.8997
+ISS-015,Signal,Mulund West,"LBS Road & MG Road crossing, Mulund W",Low,Resolved,2025-06-03,Amber light stuck no red or green,19.1728,72.9577
+ISS-016,Sewage,Vikhroli East,"Tagore Nagar Main Road, Vikhroli E",Medium,Open,2025-06-11,Manhole open no cover since 2 weeks,19.1052,72.9264
+ISS-017,Parking,Fort,"MG Road near Horniman Circle, Fort",Medium,In Progress,2025-06-09,Double parking blocking ambulance route,18.9322,72.8347
+ISS-018,Water,Worli,"Annie Besant Road, Worli Sea Face",High,Open,2025-06-13,Sewage mixing in water supply discoloured,19.0096,72.8179
+ISS-019,Road,Santacruz West,"Linking Road, near Shoppers Stop, Santacruz W",Low,Open,2025-06-14,Footpath broken accessible path blocked,19.0822,72.8397
+ISS-020,Garbage,Bhandup West,"Surya Nagar LBS Marg, Bhandup W",Medium,Open,2025-06-08,Stray animals rummaging uncovered bins,19.1462,72.9420
+ISS-021,Flooding,Hindmata,"Hindmata Junction, Dr Ambedkar Road, Parel",High,Open,2025-06-15,Junction floods knee-deep within 20 mins of rain,19.0126,72.8348
+ISS-022,Streetlight,Kandivali West,"Poisar Gymkhana Road, Kandivali W",Medium,Open,2025-06-13,Entire stretch of 500m dark since 10 days,19.2048,72.8387
+ISS-023,Road,Thane West,"Pokhran Road No 2, near Viviana Mall, Thane W",High,Open,2025-06-14,Median divider broken vehicles entering wrong side,19.2183,72.9781
+ISS-024,Garbage,Mankhurd,"Shivaji Nagar, Near BMC School, Mankhurd",High,Open,2025-06-12,Open dumping ground attracting pests and disease,19.0435,72.9302
+ISS-025,Water,Mira Road,"Shanti Park, Sector 4, Mira Road East",Medium,In Progress,2025-06-11,Water supply only 30 mins per day for a week,19.2812,72.8727
+ISS-026,Streetlight,Vasai West,"Station Road near Vasai Railway Station",Low,Open,2025-06-10,Overhead wire snapped light pole dangling,19.3629,72.8025
+ISS-027,Sewage,Kurla West,"BKC connector road, Kurla W near MMRDA ground",High,Open,2025-06-15,Raw sewage flowing openly along road edge,19.0659,72.8697
+ISS-028,Parking,Thane East,"Ghantali Road, near Ghantali Devi Temple, Thane E",Medium,Open,2025-06-13,Temple-goers blocking entire lane on weekends,19.2057,72.9927

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cit_01",
+    "name": "Aniket Sawant",
+    "points": 420,
+    "level": "Mumbai Ward Warden",
+    "reportsCount": 8,
+    "verificationsCount": 22,
+    "badge": "Safety Sentinel"
+  },
+  {
+    "id": "cit_02",
+    "name": "Priya Patel",
+    "points": 290,
+    "level": "Mumbaikar Inspector",
+    "reportsCount": 5,
+    "verificationsCount": 14,
+    "badge": "Pothole Patrol"
+  },
+  {
+    "id": "cit_03",
+    "name": "Amit Sharma",
+    "points": 180,
+    "level": "Civic Warrior",
+    "reportsCount": 3,
+    "verificationsCount": 9,
+    "badge": "Eco Watcher"
+  },
+  {
+    "id": "cit_04",
+    "name": "Rohan Deshmukh",
+    "points": 95,
+    "level": "Active Citizen",
+    "reportsCount": 2,
+    "verificationsCount": 5,
+    "badge": "Junior Scout"
+  }
+]
